@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>实时智能交互助手</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="camera-pane">
+        <video id="camera" autoplay muted playsinline></video>
+        <canvas id="overlay"></canvas>
+        <div id="sceneCaption" class="scene-caption">等待画面理解</div>
+      </section>
+      <aside class="panel">
+        <h1>实时智能交互助手</h1>
+        <dl>
+          <dt>当前身份</dt><dd id="identity">等待识别</dd>
+          <dt>画面理解</dt><dd id="scene">等待画面</dd>
+          <dt>语音识别</dt><dd id="transcript">等待录音</dd>
+          <dt>AI 回复</dt><dd id="reply">等待对话</dd>
+          <dt>状态</dt><dd id="status">初始化</dd>
+        </dl>
+        <form id="registerForm" class="register-form">
+          <h2>注册人脸</h2>
+          <label>
+            姓名
+            <input id="registerName" name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            照片
+            <input id="registerPhoto" name="photo" type="file" accept="image/*" required />
+          </label>
+          <label class="check-row">
+            <input id="replaceFace" name="replace" type="checkbox" checked />
+            覆盖同名旧样本
+          </label>
+          <button id="registerButton" type="submit">注册人脸</button>
+          <p id="registerMessage" class="register-message"></p>
+        </form>
+        <button id="record" type="button">开始录音</button>
+        <audio id="player" controls></audio>
+      </aside>
+    </main>
+    <canvas id="capture"></canvas>
+    <script src="/app.js?v=20260529-register-face"></script>
+  </body>
+</html>

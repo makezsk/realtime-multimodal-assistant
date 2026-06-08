@@ -1,0 +1,56 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+myenv/
+myvenv/
+
+# IDE and build outputs
+.idea/
+.vscode/
+dist/
+build/
+htmlcov/
+
+# Secrets and local configuration
+.env
+*.key
+*.pem
+
+# Private data, models, and generated runtime files
+data/
+models/
+runtime/
+face_data_clean/
+photos/
+pohtos/
+*.sqlite3
+*.sqlite3-*
+*.index
+*.pkl
+*.onnx
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Local media and generated documents
+*.wav
+*.mp3
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.docx
+*.pptx
+*.pdf
+*.log
+*.zip
+*.exe
+*.dll
+*.pyd
+
+# Internal planning notes
+**/docs/superpowers/
