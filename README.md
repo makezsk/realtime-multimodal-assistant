@@ -79,8 +79,6 @@ Orchestrator 总控层
 - 视觉语言模型权重
 - Vosk / Whisper / TTS 等语音模型权重
 - `.env` 本地密钥文件
-- 浏览器上传音频、TTS 输出音频和运行缓存
-- 论文、PPT、截图等生成文件
 
 仓库中保留 `.env.example`、模型下载脚本和 README 说明，使用者可以按说明在本地重新构建这些资源。
 
@@ -112,8 +110,6 @@ pip install -r whisper_tts\requirements.txt
 ```env
 FACE_DATA_DIR=face_data_clean
 ```
-
-不要把该目录提交到 GitHub。
 
 ### 视觉理解模型
 
